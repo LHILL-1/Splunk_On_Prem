@@ -1,0 +1,12 @@
+# Secrets — NEVER commit these
+*.pkrvars.hcl
+terraform.tfvars
+
+# Packer build cache
+packer/packer_cache/
+
+# Terraform state — contains passwords and IPs
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
